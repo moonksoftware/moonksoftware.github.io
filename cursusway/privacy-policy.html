@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/images/icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cursus Way - Privacy Policy / Gizlilik Politikası</title>
-    <meta name="description" content="Cursus Way Privacy Policy & Gizlilik Politikası">
+    <title>Cursus Way — Privacy Policy / Gizlilik Politikası</title>
+    <meta name="description" content="Cursus Way Privacy Policy, KVKK & GDPR Notice (TR, EN, DE, ES, FR, IT, PT)">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,197 +32,779 @@
             }
         }
     </script>
+    <style>
+        .lang-section.hidden-lang { display: none; }
+    </style>
 </head>
 
 <body>
     <div
         class="min-h-screen transition-colors duration-300 bg-gray-50 dark:bg-[#09090D] text-slate-800 dark:text-slate-100 font-sans antialiased">
-        <div class="max-w-[800px] mx-auto px-5 py-10">
-            <a href="/"
-                class="inline-block mb-5 text-brand-600 dark:text-brand-400 no-underline hover:underline">&larr;
-                Back to Moonk Software</a>
+        <div class="max-w-[820px] mx-auto px-5 py-10">
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+                <a href="/"
+                    class="inline-block text-brand-600 dark:text-brand-400 no-underline hover:underline font-medium">&larr;
+                    MoonK Software</a>
 
-            <!-- ============================== TÜRKÇE ============================== -->
-            <h1 class="text-[2rem] mb-1 font-bold text-slate-900 dark:text-white">Cursus Way — Gizlilik Politikası</h1>
-            <p class="text-slate-500 dark:text-slate-400 mb-[30px]">Son güncelleme: 17 Aralık 2026</p>
+                <nav aria-label="Language selector" class="flex flex-wrap gap-1.5" id="lang-switcher">
+                    <button type="button" data-lang-btn="tr" class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition cursor-pointer">Türkçe</button>
+                    <button type="button" data-lang-btn="en" class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition cursor-pointer">English</button>
+                    <button type="button" data-lang-btn="de" class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition cursor-pointer">Deutsch</button>
+                    <button type="button" data-lang-btn="es" class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition cursor-pointer">Español</button>
+                    <button type="button" data-lang-btn="fr" class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition cursor-pointer">Français</button>
+                    <button type="button" data-lang-btn="it" class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition cursor-pointer">Italiano</button>
+                    <button type="button" data-lang-btn="pt" class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition cursor-pointer">Português</button>
+                </nav>
+            </div>
 
-            <p class="mb-4 text-slate-700 dark:text-slate-300">
-                Bu gizlilik politikası, <strong>Moonk Software</strong> tarafından geliştirilen <strong>Cursus Way</strong>
-                (<code>com.moonksoftware.cursusway</code>, "Uygulama") adlı mobil koşu ve adım takip uygulamasının kullanıcı
-                verilerini nasıl ele aldığını açıklar. Uygulamayı kullanarak bu politikada açıklanan esasları kabul etmiş olursunuz.
-            </p>
+            <!-- ============================== TÜRKÇE (TR) ============================== -->
+            <section class="lang-section" data-lang="tr" lang="tr">
+                <h1 class="text-[2rem] mb-1 font-bold text-slate-900 dark:text-white">Cursus Way — Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+                <p class="text-slate-500 dark:text-slate-400 mb-[30px]">Son güncelleme: 20 Aralık 2026</p>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">1. Sıfır Sunucu &amp; Cihaz İçi Veri Saklama</h2>
-            <p class="mb-3 text-slate-700 dark:text-slate-300">
-                Cursus Way tamamen <strong>çevrimdışı öncelikli (offline-first)</strong> ve <strong>sunucusuz</strong> bir
-                uygulamadır. Uygulamayı kullanmak için hesap açmanız, giriş yapmanız veya ad, e-posta, telefon numarası gibi
-                kimlik bilgilerinizi paylaşmanız <strong>gerekmez</strong>. Geliştirici olarak biz <strong>hiçbir kişisel
-                verinizi, sağlık/aktivite verinizi veya GPS konum bilginizi kendi sunucularımızda toplamaz, saklamaz veya
-                üçüncü taraflara aktarmayız</strong>.
-            </p>
-            <p class="mb-3 font-semibold text-slate-800 dark:text-slate-200">Aşağıdaki veriler yalnızca <strong>kendi cihazınızda yerel olarak</strong> saklanır:</p>
-            <ul class="ml-5 list-disc mb-3 text-slate-600 dark:text-slate-300">
-                <li class="mb-2">Koşu ve yürüyüş kayıtlarınız (GPS rotaları, mesafe, süre, tempo, hız, yükseklik, split tablosu ve isteğe bağlı notlar)</li>
-                <li class="mb-2">Günlük adım sayılarınız ve adım geçmişiniz</li>
-                <li class="mb-2">Kalori ve adım uzunluğu hesabı için isteğe bağlı girdiğiniz boy, kilo ve hedef bilgileriniz</li>
-                <li class="mb-2">Uygulama tercihleriniz ve isteğe bağlı cihazınıza indirdiğiniz çevrimdışı harita paketleri</li>
-            </ul>
-            <p class="mb-4 text-slate-700 dark:text-slate-300">
-                Bu verilerin kontrolü tamamen sizdedir. Dilediğiniz zaman uygulama içindeki ücretsiz <strong>JSON Yedek Al / Yükle</strong>
-                ve <strong>GPX Dışa Aktarma</strong> araçlarıyla verilerinizi yedekleyebilir, uygulama içinden tek tıkla silebilir
-                veya uygulamayı cihazınızdan kaldırarak tüm yerel verileri kalıcı olarak temizleyebilirsiniz.
-            </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Bu Gizlilik Politikası ve 6698 sayılı Kişisel Verilerin Korunması Kanunu (<strong>KVKK</strong>) Aydınlatma Metni,
+                    <strong>MoonK Software</strong> tarafından geliştirilen <strong>Cursus Way</strong>
+                    (<code>com.moonksoftware.cursusway</code>, "Uygulama") adlı mobil koşu ve adım takip uygulamasının kullanıcı
+                    verilerini nasıl ele aldığını açıklar. Uygulamayı kullanarak bu politikada açıklanan esasları kabul etmiş olursunuz.
+                </p>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">2. Konum ve Arka Plan Konum Kullanımı</h2>
-            <p class="mb-4 text-slate-700 dark:text-slate-300">
-                Cursus Way, <strong>yalnızca siz bir koşu veya yürüyüş kaydı başlattığınızda</strong> rotanızı, mesafenizi,
-                temponuzu ve hızınızı ekran kilitliyken veya uygulama arka plandayken kesintisiz kaydedebilmek için ön plan ve
-                arka plan konum (GPS) iznini kullanır. Konum verileriniz yalnızca cihazınızdaki yerel veritabanına yazılır;
-                <strong>asla sunucularımıza gönderilmez, reklam hedeflemesinde kullanılmaz ve üçüncü taraflarla paylaşılmaz</strong>.
-            </p>
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">1. Veri Sorumlusu ve KVKK Aydınlatma Metni (Md. 10 &amp; 11)</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    <strong>Veri Sorumlusu:</strong> MoonK Software<br />
+                    <strong>İletişim E-postası:</strong> <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                </p>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    MoonK Software, Cursus Way üzerinden kullanıcıların hiçbir kişisel verisini, sağlık/aktivite verisini veya GPS
+                    konum bilgisini kendi sunucularında toplamaz, işlemez, saklamaz ve üçüncü taraflara aktarmaz. Uygulamada yalnızca
+                    aşağıda belirtilen üçüncü taraf reklam SDK'sı (Google AdMob) kendi gizlilik politikası çerçevesinde sınırlı teknik
+                    veriler işleyebilir.
+                </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    KVKK'nın 11. maddesi kapsamındaki haklarınıza (bilgi talep etme, verilerin silinmesini isteme vb.) ilişkin her türlü
+                    başvurunuzu <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                    adresine iletebilirsiniz. Tüm egzersiz ve adım verileriniz yalnızca kendi cihazınızda saklandığı için bu verileri
+                    istediğiniz an uygulama içinden veya uygulamayı cihazınızdan kaldırarak kalıcı olarak silebilirsiniz.
+                </p>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">3. Harita Servisleri (OpenFreeMap)</h2>
-            <p class="mb-4 text-slate-700 dark:text-slate-300">
-                Harita görünümünü göstermek ve isteğe bağlı çevrimdışı harita paketi indirmek için cihazınız anonim harita
-                karolarını <strong>OpenFreeMap</strong> sunucularından indirebilir. Bu isteklerde hiçbir hesap bilgisi, adım
-                veya sağlık verisi paylaşılmaz.
-            </p>
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">2. Sıfır Sunucu &amp; Cihaz İçi Veri Saklama</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    Cursus Way tamamen <strong>çevrimdışı öncelikli (offline-first)</strong> ve <strong>sunucusuz</strong> bir
+                    uygulamadır. Uygulamayı kullanmak için hesap açmanız, giriş yapmanız veya ad, e-posta, telefon numarası gibi
+                    kimlik bilgilerinizi paylaşmanız <strong>gerekmez</strong>.
+                </p>
+                <p class="mb-3 font-semibold text-slate-800 dark:text-slate-200">Aşağıdaki veriler yalnızca kendi cihazınızda yerel olarak saklanır:</p>
+                <ul class="ml-5 list-disc mb-3 text-slate-600 dark:text-slate-300">
+                    <li class="mb-2">Koşu ve yürüyüş kayıtlarınız (GPS rotaları, mesafe, süre, tempo, hız, yükseklik, 1 km split tablosu ve isteğe bağlı notlar)</li>
+                    <li class="mb-2">Günlük adım sayılarınız ve adım geçmişiniz</li>
+                    <li class="mb-2">Kalori ve adım uzunluğu hesabı için isteğe bağlı girdiğiniz boy, kilo ve hedef bilgileriniz</li>
+                    <li class="mb-2">Uygulama tercihleriniz (dil, pil/bildirim tercihi) ve isteğe bağlı cihazınıza indirdiğiniz çevrimdışı harita paketleri</li>
+                </ul>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Verilerinizin kontrolü tamamen sizdedir. Dilediğiniz zaman ücretsiz <strong>JSON Yedek Al / Yükle</strong> ve
+                    <strong>GPX Dışa Aktarma</strong> araçlarıyla verilerinizi yedekleyebilir, uygulama içinden silebilir veya
+                    uygulamayı kaldırarak tüm yerel kayıtları kalıcı olarak temizleyebilirsiniz. Uzak bir hesap olmadığı için silinmesi
+                    gereken bir sunucu kaydı bulunmaz.
+                </p>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">4. Üçüncü Taraf Reklamlar (Google AdMob)</h2>
-            <p class="mb-3 text-slate-700 dark:text-slate-300">
-                Uygulamanın ücretsiz sürümünde reklam göstermek için <strong>Google AdMob</strong> (Google Mobile Ads SDK)
-                kullanılır. Reklamlar, Google UMP rıza akışı çerçevesinde ve <strong>kişiselleştirilmemiş reklam</strong>
-                modunda talep edilir. Pro abonelik aktifken reklamlar tamamen devre dışı bırakılır.
-            </p>
-            <p class="mb-3 text-slate-700 dark:text-slate-300">
-                <strong>Önemli:</strong> Koşu rotalarınız, GPS konumunuz, adım sayınız, boy/kilo veya sağlık verileriniz
-                AdMob ile <strong>kesinlikle paylaşılmaz</strong>. AdMob, yalnızca reklam sunumu ve dolandırıcılık önleme
-                amacıyla sınırlı teknik verileri (cihaz bilgisi, reklam kimliği, IP tabanlı yaklaşık bölge ve reklam etkileşimleri)
-                işleyebilir. Google'ın veri kullanımı hakkında bilgi için:
-                <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener"
-                    class="text-brand-600 dark:text-brand-400 hover:underline">
-                    Google'ın Gizlilik ve Şartlar sayfası</a>.
-            </p>
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">3. Konum ve Arka Plan Konum Kullanımı</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Cursus Way, <strong>yalnızca siz aktif bir koşu veya yürüyüş kaydı başlattığınızda</strong> ekran kilitliyken veya
+                    uygulama arka plandayken rotanızı, mesafenizi, temponuzu ve hızınızı kesintisiz ölçebilmek için ön plan ve arka plan
+                    konum (GPS) iznini kullanır. Konum verileriniz yalnızca cihazınızdaki yerel veritabanına kaydedilir; <strong>asla
+                    sunucularımıza gönderilmez, reklam hedeflemesinde kullanılmaz ve üçüncü taraflarla paylaşılmaz</strong>.
+                </p>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">5. Uygulama İçi Abonelikler (Google Play Billing)</h2>
-            <p class="mb-4 text-slate-700 dark:text-slate-300">
-                Pro üyelik (aylık / yıllık) satın alımları ve abonelik yönetimi tamamen <strong>Google Play</strong> üzerinden
-                gerçekleştirilir. Kredi kartı veya ödeme bilgileriniz tarafımızca görülmez ve saklanmaz; uygulama yalnızca
-                Google Play üzerinden aktif abonelik durumunuzu yerel olarak doğrular.
-            </p>
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">4. Harita Servisleri (OpenFreeMap)</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Harita görünümünü yüklemek ve isteğe bağlı çevrimdışı harita paketi indirmek için cihazınız anonim harita
+                    karolarını <a href="https://openfreemap.org" target="_blank" rel="noopener" class="text-brand-600 dark:text-brand-400 hover:underline">OpenFreeMap</a>
+                    sunucularından indirebilir. Bu isteklerde hiçbir hesap bilgisi, adım veya sağlık verisi paylaşılmaz.
+                </p>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">6. Kullanılan Cihaz İzinleri</h2>
-            <ul class="ml-5 list-disc mb-4 text-slate-600 dark:text-slate-300">
-                <li class="mb-2"><strong>Konum (Ön Plan &amp; Arka Plan):</strong> Aktif koşu sırasında GPS rota, mesafe ve tempo ölçümü.</li>
-                <li class="mb-2"><strong>Fiziksel Aktivite (ACTIVITY_RECOGNITION):</strong> Gün içi ve koşu sırasındaki donanım adım sayacı erişimi.</li>
-                <li class="mb-2"><strong>Bildirimler &amp; Ön Plan Servisi:</strong> Uygulama kapalıyken canlı adım/koşu istatistiklerini ve kilit ekranı kontrollerini göstermek.</li>
-                <li class="mb-2"><strong>Fotoğraflar / Dosyalar (İsteğe Bağlı):</strong> Yalnızca siz seçtiğinizde paylaşım kartına arka plan fotoğrafı eklemek veya JSON/GPX yedeği içe/dışa aktarmak için.</li>
-                <li class="mb-2"><strong>İnternet Erişimi:</strong> Harita karoları, ücretsiz sürüm reklamları ve Google Play abonelik doğrulaması için.</li>
-            </ul>
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">5. Üçüncü Taraf Reklamlar (Google AdMob)</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    Cursus Way ücretsiz bir uygulamadır ve geliştirme maliyetlerini karşılamak için <strong>Google AdMob</strong>
+                    (Google Mobile Ads SDK) aracılığıyla geçiş reklamları (egzersiz bitiminde) ve kullanıcı isteğine bağlı ödüllü video
+                    reklamları gösterir. Reklamlar, Google UMP rıza akışı çerçevesinde ve <strong>kişiselleştirilmemiş reklam</strong>
+                    modunda talep edilir.
+                </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    <strong>Önemli:</strong> Koşu rotalarınız, GPS konumunuz, adım sayınız, boy/kilo veya sağlık verileriniz AdMob ile
+                    <strong>kesinlikle paylaşılmaz</strong>. AdMob yalnızca reklam sunumu ve dolandırıcılık önleme amacıyla sınırlı
+                    teknik verileri (cihaz bilgisi, reklam kimliği, IP tabanlı yaklaşık bölge ve reklam etkileşimleri) işleyebilir.
+                    Google'ın veri kullanımı hakkında bilgi için:
+                    <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" class="text-brand-600 dark:text-brand-400 hover:underline">Google Gizlilik ve Şartlar</a>.
+                </p>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">7. Çocukların Gizliliği</h2>
-            <p class="mb-4 text-slate-700 dark:text-slate-300">
-                Cursus Way 13 yaşından küçük çocuklara yönelik değildir. Bilerek 13 yaşından küçük çocuklardan kişisel veri toplamayız.
-            </p>
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">6. Kullanılan Cihaz İzinleri</h2>
+                <ul class="ml-5 list-disc mb-4 text-slate-600 dark:text-slate-300">
+                    <li class="mb-2"><strong>Konum (Ön Plan &amp; Arka Plan):</strong> Aktif koşu/yürüyüş sırasında GPS rota, mesafe ve tempo ölçümü.</li>
+                    <li class="mb-2"><strong>Fiziksel Aktivite (ACTIVITY_RECOGNITION):</strong> Gün içi ve egzersiz sırasındaki donanım adım sayacı erişimi.</li>
+                    <li class="mb-2"><strong>Bildirimler &amp; Ön Plan Servisi:</strong> Aktif egzersiz sırasında canlı istatistikler / kilit ekranı kontrolleri ve isteğe bağlı (kullanıcı açarsa) gün içi adım bildirimi.</li>
+                    <li class="mb-2"><strong>Fotoğraflar / Dosyalar (İsteğe Bağlı):</strong> Yalnızca siz başlattığınızda paylaşım kartına arka plan fotoğrafı eklemek veya JSON/GPX yedeği içe/dışa aktarmak için.</li>
+                    <li class="mb-2"><strong>İnternet Erişimi:</strong> Yalnızca harita karolarını yüklemek ve Google AdMob reklamlarını göstermek için.</li>
+                </ul>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">8. Değişiklikler ve İletişim</h2>
-            <p class="mb-4 text-slate-700 dark:text-slate-300">
-                Bu gizlilik politikası zaman zaman güncellenebilir; değişiklikler bu sayfada yayımlandığı anda yürürlüğe girer.
-                Sorularınız için bizimle iletişime geçebilirsiniz:<br />
-                E-posta: <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
-            </p>
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">7. Sağlık ve Fitness Feragatnamesi</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Cursus Way tarafından hesaplanan adım sayısı, mesafe, tempo, hız ve tahmini kalori değerleri yalnızca genel spor,
+                    fitness ve kişisel bilgilendirme amaçlıdır. Uygulama tıbbi bir cihaz değildir ve tıbbi tavsiye, teşhis veya tedavi
+                    yerine geçmez.
+                </p>
 
-            <hr class="my-12 border-t border-slate-300 dark:border-slate-700">
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">8. Çocukların Gizliliği</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Cursus Way 13 yaşından küçük çocuklara yönelik değildir. Bilerek 13 yaşından küçük çocuklardan kişisel veri toplamayız.
+                </p>
 
-            <!-- ============================== ENGLISH ============================== -->
-            <h1 class="text-[2rem] mb-1 font-bold text-slate-900 dark:text-white">Cursus Way — Privacy Policy</h1>
-            <p class="text-slate-500 dark:text-slate-400 mb-[30px]">Last updated: 17 December 2026</p>
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">9. Değişiklikler ve İletişim</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Bu gizlilik politikası zaman zaman güncellenebilir; değişiklikler bu sayfada yayımlandığı anda yürürlüğe girer.
+                    Sorularınız için bizimle iletişime geçebilirsiniz:<br />
+                    E-posta: <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                </p>
+            </section>
 
-            <p class="mb-4 text-slate-700 dark:text-slate-300">
-                This privacy policy explains how <strong>Cursus Way</strong> (<code>com.moonksoftware.cursusway</code>, the "App"),
-                developed by <strong>Moonk Software</strong>, handles user data. By using the App, you agree to the practices
-                described in this policy.
-            </p>
+            <!-- ============================== ENGLISH (EN) ============================== -->
+            <section class="lang-section" data-lang="en" lang="en">
+                <h1 class="text-[2rem] mb-1 font-bold text-slate-900 dark:text-white">Cursus Way — Privacy Policy &amp; Data Notice</h1>
+                <p class="text-slate-500 dark:text-slate-400 mb-[30px]">Last updated: 20 December 2026</p>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">1. Zero-Server &amp; On-Device Storage</h2>
-            <p class="mb-3 text-slate-700 dark:text-slate-300">
-                Cursus Way is an <strong>offline-first, serverless</strong> running and step-tracking app. You are
-                <strong>not required</strong> to create an account, sign in, or provide your name, email, or phone number.
-                As the developer, we <strong>do not collect, store, or transmit any personal data, health/fitness metrics,
-                or GPS location data to our servers</strong>.
-            </p>
-            <p class="mb-3 font-semibold text-slate-800 dark:text-slate-200">The following data is stored <strong>locally on your device only</strong>:</p>
-            <ul class="ml-5 list-disc mb-3 text-slate-600 dark:text-slate-300">
-                <li class="mb-2">Your run and walk recordings (GPS routes, distance, duration, pace, speed, elevation, km splits, and optional notes)</li>
-                <li class="mb-2">Your daily step counts and step history</li>
-                <li class="mb-2">Optional height, weight, and fitness goals used locally for calorie and stride calculations</li>
-                <li class="mb-2">App preferences and optional downloaded offline map packs</li>
-            </ul>
-            <p class="mb-4 text-slate-700 dark:text-slate-300">
-                You remain in full control of your data. You can export or restore your workouts anytime using the free built-in
-                <strong>JSON Backup / Restore</strong> and <strong>GPX Export</strong> tools, delete all records inside the App,
-                or uninstall the App to permanently erase all local data.
-            </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    This Privacy Policy explains how <strong>Cursus Way</strong> (<code>com.moonksoftware.cursusway</code>, the "App"),
+                    developed by <strong>MoonK Software</strong>, handles user data. By using the App, you agree to the practices
+                    described in this policy.
+                </p>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">2. Location &amp; Background Location Usage</h2>
-            <p class="mb-4 text-slate-700 dark:text-slate-300">
-                Cursus Way uses foreground and background location (GPS) <strong>only while you actively record a run or walk</strong>
-                so that your route, distance, pace, and speed continue to be tracked accurately even when the screen is locked
-                or the App is in the background. Location data is saved strictly to your device's local database and is
-                <strong>never uploaded to our servers, used for advertising, or shared with third parties</strong>.
-            </p>
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">1. Data Controller &amp; Your Rights (GDPR / KVKK)</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    <strong>Data Controller:</strong> MoonK Software<br />
+                    <strong>Contact Email:</strong> <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    MoonK Software does not collect, store, process, or transmit your personal data, health/fitness metrics, or GPS
+                    location data on any remote server. Only the third-party advertising SDK listed below (Google AdMob) may process
+                    limited technical data under Google's own privacy policy. You may contact us anytime at
+                    <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                    regarding your privacy rights (access, erasure, or inquiries).
+                </p>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">3. Map Tiles (OpenFreeMap)</h2>
-            <p class="mb-4 text-slate-700 dark:text-slate-300">
-                To display maps and download optional offline map regions, your device fetches anonymous map tiles from
-                <strong>OpenFreeMap</strong>. No account, step count, or health data is sent with these requests.
-            </p>
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">2. Zero-Server &amp; On-Device Storage</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    Cursus Way is an <strong>offline-first, serverless</strong> running and step-tracking app. You are
+                    <strong>not required</strong> to create an account, sign in, or provide your name, email, or phone number.
+                </p>
+                <p class="mb-3 font-semibold text-slate-800 dark:text-slate-200">The following data is stored locally on your device only:</p>
+                <ul class="ml-5 list-disc mb-3 text-slate-600 dark:text-slate-300">
+                    <li class="mb-2">Your run and walk recordings (GPS routes, distance, duration, pace, speed, elevation, km splits, and optional notes)</li>
+                    <li class="mb-2">Your daily step counts and step history</li>
+                    <li class="mb-2">Optional height, weight, and fitness goals used locally for calorie and stride calculations</li>
+                    <li class="mb-2">App preferences (language, battery/notification settings) and optional downloaded offline map packs</li>
+                </ul>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    You remain in full control of your data. You can export or restore your workouts anytime using the free built-in
+                    <strong>JSON Backup / Restore</strong> and <strong>GPX Export</strong> tools, delete records inside the App, or
+                    uninstall the App / clear app storage to permanently erase all local data. Because no account exists, there is no
+                    remote user profile to delete.
+                </p>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">4. Third-Party Advertising (Google AdMob)</h2>
-            <p class="mb-3 text-slate-700 dark:text-slate-300">
-                The free version of the App displays ads via <strong>Google AdMob</strong> (Google Mobile Ads SDK). Ads are
-                requested using Google's UMP consent flow and in <strong>non-personalized ads</strong> mode. Active Pro
-                subscriptions disable all ads completely.
-            </p>
-            <p class="mb-3 text-slate-700 dark:text-slate-300">
-                <strong>Important:</strong> Your GPS routes, step counts, height/weight, and health metrics are
-                <strong>never shared</strong> with AdMob. AdMob may process limited technical data (such as device information,
-                Advertising ID, IP-based approximate region, and ad interactions) solely to serve ads and prevent fraud.
-                For more details, see
-                <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener"
-                    class="text-brand-600 dark:text-brand-400 hover:underline">
-                    Google's Privacy &amp; Terms</a>.
-            </p>
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">3. Location &amp; Background Location Usage</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Cursus Way uses foreground and background location (GPS) <strong>only while you actively record a run or walk</strong>
+                    so that your route, distance, pace, and speed continue to be tracked accurately when the screen is locked or the App
+                    is in the background. Location data is saved strictly to your device's local database and is <strong>never uploaded
+                    to our servers, used for advertising, or shared with third parties</strong>.
+                </p>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">5. In-App Subscriptions (Google Play Billing)</h2>
-            <p class="mb-4 text-slate-700 dark:text-slate-300">
-                Pro subscriptions (monthly / yearly) and billing management are handled entirely by <strong>Google Play</strong>.
-                We never see or store your payment or card details; the App only queries Google Play locally to verify your
-                active subscription entitlement.
-            </p>
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">4. Map Services (OpenFreeMap)</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    To display maps and download optional offline map regions, your device fetches anonymous map tiles from
+                    <a href="https://openfreemap.org" target="_blank" rel="noopener" class="text-brand-600 dark:text-brand-400 hover:underline">OpenFreeMap</a>.
+                    No account, step count, or health data is sent with these requests.
+                </p>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">6. Permissions Used</h2>
-            <ul class="ml-5 list-disc mb-4 text-slate-600 dark:text-slate-300">
-                <li class="mb-2"><strong>Location (Foreground &amp; Background):</strong> GPS route, distance, and pace tracking during active workouts.</li>
-                <li class="mb-2"><strong>Physical Activity (ACTIVITY_RECOGNITION):</strong> Hardware step counter access for daily steps and workouts.</li>
-                <li class="mb-2"><strong>Notifications &amp; Foreground Service:</strong> Persistent live step/run stats and lock-screen workout controls.</li>
-                <li class="mb-2"><strong>Photos / Files (Optional):</strong> Only when initiated by you to pick a share-card photo or import/export JSON/GPX backups.</li>
-                <li class="mb-2"><strong>Internet Access:</strong> Map tiles, free-tier ads, and Google Play subscription verification.</li>
-            </ul>
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">5. Third-Party Advertising (Google AdMob)</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    Cursus Way is a free app supported by <strong>Google AdMob</strong> (Google Mobile Ads SDK), displaying post-workout
+                    interstitial ads and optional user-initiated rewarded video ads. Ads are requested using Google's UMP consent flow
+                    and in <strong>non-personalized ads</strong> mode.
+                </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    <strong>Important:</strong> Your GPS routes, step counts, height/weight, and health metrics are <strong>never shared</strong>
+                    with AdMob. AdMob may process limited technical data (such as device information, Advertising ID, IP-based approximate
+                    region, and ad interactions) solely to serve ads and prevent fraud. For more details, see
+                    <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" class="text-brand-600 dark:text-brand-400 hover:underline">Google's Privacy &amp; Terms</a>.
+                </p>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">7. Children's Privacy</h2>
-            <p class="mb-4 text-slate-700 dark:text-slate-300">
-                Cursus Way is not directed to children under the age of 13. We do not knowingly collect personal data from children under 13.
-            </p>
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">6. Device Permissions Used</h2>
+                <ul class="ml-5 list-disc mb-4 text-slate-600 dark:text-slate-300">
+                    <li class="mb-2"><strong>Location (Foreground &amp; Background):</strong> GPS route, distance, and pace tracking during active workouts.</li>
+                    <li class="mb-2"><strong>Physical Activity (ACTIVITY_RECOGNITION):</strong> Hardware step counter access for daily steps and workouts.</li>
+                    <li class="mb-2"><strong>Notifications &amp; Foreground Service:</strong> Live workout stats / lock-screen controls during runs, and an optional user-controlled daily step notification.</li>
+                    <li class="mb-2"><strong>Photos / Files (Optional):</strong> Only when initiated by you to pick a share-card photo or import/export JSON/GPX backups.</li>
+                    <li class="mb-2"><strong>Internet Access:</strong> Used solely to load map tiles and serve Google AdMob ads.</li>
+                </ul>
 
-            <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">8. Changes &amp; Contact</h2>
-            <p class="mb-4 text-slate-700 dark:text-slate-300">
-                We may update this privacy policy from time to time. Changes take effect as soon as they are posted on this page.
-                If you have any questions, please contact us:<br />
-                Email: <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
-            </p>
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">7. Health &amp; Fitness Disclaimer</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Step counts, distance, pace, speed, and estimated calories calculated by Cursus Way are provided solely for general
+                    fitness and informational purposes. The App is not a medical device and does not provide medical advice, diagnosis,
+                    or treatment.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">8. Children's Privacy</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Cursus Way is not directed to children under the age of 13. We do not knowingly collect personal data from children under 13.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">9. Changes &amp; Contact</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    We may update this privacy policy from time to time. Changes take effect as soon as they are posted on this page.
+                    If you have any questions, please contact us:<br />
+                    Email: <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                </p>
+            </section>
+
+            <!-- ============================== DEUTSCH (DE) ============================== -->
+            <section class="lang-section" data-lang="de" lang="de">
+                <h1 class="text-[2rem] mb-1 font-bold text-slate-900 dark:text-white">Cursus Way — Datenschutzerklärung</h1>
+                <p class="text-slate-500 dark:text-slate-400 mb-[30px]">Zuletzt aktualisiert: 20. Dezember 2026</p>
+
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Diese Datenschutzerklärung erläutert, wie die von <strong>MoonK Software</strong> entwickelte mobile Lauf- und
+                    Schrittzähler-App <strong>Cursus Way</strong> (<code>com.moonksoftware.cursusway</code>, „App“) mit Nutzerdaten
+                    umgeht. Mit der Nutzung der App stimmen Sie den hier beschriebenen Grundsätzen zu.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">1. Verantwortlicher &amp; Ihre Rechte (DSGVO)</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    <strong>Verantwortlicher:</strong> MoonK Software<br />
+                    <strong>Kontakt-E-Mail:</strong> <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    MoonK Software erhebt, speichert, verarbeitet oder übermittelt keine personenbezogenen Daten, Gesundheits-/Fitnessdaten
+                    oder GPS-Standortdaten auf eigenen Servern. Lediglich das unten aufgeführte Werbe-SDK (Google AdMob) kann begrenzte
+                    technische Daten gemäß der Google-Datenschutzerklärung verarbeiten. Bei Fragen zu Ihren Rechten (Auskunft, Löschung)
+                    erreichen Sie uns jederzeit unter <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">2. Keine Server &amp; Lokale Speicherung</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    Cursus Way ist eine <strong>Offline-First-App ohne Server</strong>. Sie müssen kein Konto erstellen, sich nicht
+                    anmelden und weder Namen, E-Mail-Adresse noch Telefonnummer angeben.
+                </p>
+                <p class="mb-3 font-semibold text-slate-800 dark:text-slate-200">Folgende Daten werden ausschließlich lokal auf Ihrem Gerät gespeichert:</p>
+                <ul class="ml-5 list-disc mb-3 text-slate-600 dark:text-slate-300">
+                    <li class="mb-2">Ihre Lauf- und Gehaufzeichnungen (GPS-Routen, Distanz, Dauer, Tempo, Geschwindigkeit, Höhenmeter, km-Splits, optionale Notizen)</li>
+                    <li class="mb-2">Ihre täglichen Schrittzahlen und der Schrittverlauf</li>
+                    <li class="mb-2">Optionale Angaben zu Größe, Gewicht und Zielen für lokale Kalorien- und Schrittlängenberechnungen</li>
+                    <li class="mb-2">App-Einstellungen sowie optional heruntergeladene Offline-Kartenpakete</li>
+                </ul>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Sie behalten die volle Kontrolle über Ihre Daten: Mit den kostenlosen Funktionen <strong>JSON-Backup / Wiederherstellung</strong>
+                    und <strong>GPX-Export</strong> können Sie Ihre Daten sichern, sie jederzeit in der App löschen oder durch
+                    Deinstallation der App vollständig entfernen.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">3. Standort- und Hintergrundstandortnutzung</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Cursus Way nutzt den Vordergrund- und Hintergrundstandort (GPS) <strong>ausschließlich während einer aktiv von Ihnen
+                    gestarteten Lauf- oder Gehaufzeichnung</strong>, damit Route, Distanz und Tempo auch bei gesperrtem Bildschirm
+                    aufgezeichnet werden. Standortdaten bleiben streng lokal auf Ihrem Gerät und werden <strong>niemals auf Server
+                    hochgeladen, für Werbung genutzt oder an Dritte weitergegeben</strong>.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">4. Kartendienste (OpenFreeMap)</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Zur Kartenanzeige und für optionale Offline-Karten lädt Ihr Gerät anonyme Kartenkacheln von
+                    <a href="https://openfreemap.org" target="_blank" rel="noopener" class="text-brand-600 dark:text-brand-400 hover:underline">OpenFreeMap</a>.
+                    Dabei werden keine Konto-, Schritt- oder Gesundheitsdaten übertragen.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">5. Werbung von Drittanbietern (Google AdMob)</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    Cursus Way ist kostenlos und nutzt <strong>Google AdMob</strong> (Google Mobile Ads SDK) für Interstitial-Anzeigen
+                    nach dem Training sowie optionale Prämien-Videoanzeigen. Anzeigen werden über den Google-UMP-Einwilligungsdialog im
+                    Modus für <strong>nicht personalisierte Werbung</strong> angefordert.
+                </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    <strong>Wichtig:</strong> Ihre GPS-Routen, Schritte, Körperdaten und Gesundheitswerte werden <strong>niemals</strong>
+                    an AdMob weitergegeben. AdMob verarbeitet ausschließlich begrenzte technische Daten (Geräteinformationen, Werbe-ID,
+                    ungefähre Region anhand der IP, Anzeigeninteraktionen) zur Auslieferung und Betrugsprävention. Weitere Informationen:
+                    <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" class="text-brand-600 dark:text-brand-400 hover:underline">Datenschutzerklärung von Google</a>.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">6. Verwendete Geräteberechtigungen</h2>
+                <ul class="ml-5 list-disc mb-4 text-slate-600 dark:text-slate-300">
+                    <li class="mb-2"><strong>Standort (Vorder- &amp; Hintergrund):</strong> GPS-Route, Distanz und Tempo während aktiver Trainings.</li>
+                    <li class="mb-2"><strong>Körperliche Aktivität (ACTIVITY_RECOGNITION):</strong> Zugriff auf den Hardware-Schrittzähler.</li>
+                    <li class="mb-2"><strong>Benachrichtigungen &amp; Vordergrunddienst:</strong> Live-Trainingssteuerung auf dem Sperrbildschirm und optionale tägliche Schritt-Benachrichtigung.</li>
+                    <li class="mb-2"><strong>Fotos / Dateien (Optional):</strong> Nur auf Ihre Initiative hin für Hintergrundfotos von Share-Cards oder JSON/GPX-Import/Export.</li>
+                    <li class="mb-2"><strong>Internetzugang:</strong> Ausschließlich für Kartenkacheln und Google AdMob-Anzeigen.</li>
+                </ul>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">7. Gesundheits- und Fitness-Haftungsausschluss</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Die von Cursus Way berechneten Schritte, Distanzen, Tempi und geschätzten Kalorien dienen ausschließlich allgemeinen
+                    Fitness- und Informationszwecken. Die App ist kein Medizinprodukt und ersetzt keine medizinische Beratung, Diagnose
+                    oder Behandlung.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">8. Datenschutz von Kindern</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Cursus Way richtet sich nicht an Kinder unter 13 Jahren. Wir erheben wissentlich keine personenbezogenen Daten von Kindern unter 13 Jahren.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">9. Änderungen &amp; Kontakt</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Diese Datenschutzerklärung kann gelegentlich aktualisiert werden; Änderungen gelten ab Veröffentlichung auf dieser Seite.
+                    Bei Fragen kontaktieren Sie uns bitte:<br />
+                    E-Mail: <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                </p>
+            </section>
+
+            <!-- ============================== ESPAÑOL (ES) ============================== -->
+            <section class="lang-section" data-lang="es" lang="es">
+                <h1 class="text-[2rem] mb-1 font-bold text-slate-900 dark:text-white">Cursus Way — Política de Privacidad</h1>
+                <p class="text-slate-500 dark:text-slate-400 mb-[30px]">Última actualización: 20 de diciembre de 2026</p>
+
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Esta Política de Privacidad explica cómo <strong>Cursus Way</strong> (<code>com.moonksoftware.cursusway</code>, la "Aplicación"),
+                    desarrollada por <strong>MoonK Software</strong>, trata los datos de los usuarios. Al usar la Aplicación, aceptas
+                    las prácticas descritas en esta política.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">1. Responsable del Tratamiento y tus Derechos (RGPD)</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    <strong>Responsable del Tratamiento:</strong> MoonK Software<br />
+                    <strong>Correo electrónico:</strong> <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    MoonK Software no recopila, almacena, procesa ni transmite tus datos personales, métricas de salud/actividad ni tu
+                    ubicación GPS en ningún servidor propio. Únicamente el SDK de publicidad indicado más abajo (Google AdMob) puede
+                    tratar datos técnicos limitados conforme a la política de Google. Puedes escribirnos en cualquier momento a
+                    <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">2. Sin Servidores y Almacenamiento Local</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    Cursus Way es una aplicación <strong>offline-first y sin servidores</strong>. No necesitas crear una cuenta, iniciar
+                    sesión ni facilitar tu nombre, correo electrónico o teléfono.
+                </p>
+                <p class="mb-3 font-semibold text-slate-800 dark:text-slate-200">Los siguientes datos se guardan exclusivamente en tu dispositivo:</p>
+                <ul class="ml-5 list-disc mb-3 text-slate-600 dark:text-slate-300">
+                    <li class="mb-2">Tus registros de carrera y caminata (rutas GPS, distancia, duración, ritmo, velocidad, altitud, parciales por km y notas opcionales)</li>
+                    <li class="mb-2">Tus pasos diarios y el historial de pasos</li>
+                    <li class="mb-2">Altura, peso y objetivos opcionales usados localmente para estimar calorías y longitud de zancada</li>
+                    <li class="mb-2">Preferencias de la app y paquetes opcionales de mapas sin conexión</li>
+                </ul>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Tienes el control total de tus datos: puedes hacer copias de seguridad gratuitas con <strong>Copia / Restauración JSON</strong>
+                    y <strong>Exportación GPX</strong>, borrar registros dentro de la app o desinstalar la Aplicación para eliminar
+                    permanentemente todos los datos locales.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">3. Ubicación y Ubicación en Segundo Plano</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Cursus Way utiliza la ubicación en primer y segundo plano (GPS) <strong>únicamente mientras registras activamente una
+                    carrera o caminata</strong> para seguir tu ruta, distancia y ritmo con la pantalla bloqueada. Los datos de ubicación
+                    se guardan solo en la base de datos local de tu dispositivo y <strong>nunca se suben a servidores ni se comparten con
+                    terceros</strong>.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">4. Servicios de Mapas (OpenFreeMap)</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Para mostrar mapas y descargar regiones sin conexión, tu dispositivo obtiene teselas anónimas de
+                    <a href="https://openfreemap.org" target="_blank" rel="noopener" class="text-brand-600 dark:text-brand-400 hover:underline">OpenFreeMap</a>.
+                    No se envía ningún dato de cuenta, pasos ni salud en estas solicitudes.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">5. Publicidad de Terceros (Google AdMob)</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    Cursus Way es gratuita y utiliza <strong>Google AdMob</strong> (Google Mobile Ads SDK) para mostrar anuncios
+                    intersticiales al finalizar un entrenamiento y anuncios de vídeo recompensados opcionales. Los anuncios se solicitan
+                    mediante el consentimiento UMP de Google y en modo de <strong>anuncios no personalizados</strong>.
+                </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    <strong>Importante:</strong> Tus rutas GPS, pasos, peso/altura y datos de salud <strong>nunca se comparten</strong>
+                    con AdMob. AdMob solo puede tratar datos técnicos limitados (información del dispositivo, ID de publicidad, región
+                    aproximada por IP e interacciones con anuncios) para mostrar anuncios y prevenir el fraude. Más información en
+                    <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" class="text-brand-600 dark:text-brand-400 hover:underline">Privacidad y Condiciones de Google</a>.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">6. Permisos del Dispositivo</h2>
+                <ul class="ml-5 list-disc mb-4 text-slate-600 dark:text-slate-300">
+                    <li class="mb-2"><strong>Ubicación (Primer y Segundo Plano):</strong> Seguimiento GPS de ruta, distancia y ritmo durante entrenamientos activos.</li>
+                    <li class="mb-2"><strong>Actividad Física (ACTIVITY_RECOGNITION):</strong> Acceso al contador de pasos del hardware.</li>
+                    <li class="mb-2"><strong>Notificaciones y Servicio en Primer Plano:</strong> Controles en pantalla de bloqueo durante carreras y notificación opcional de pasos diarios.</li>
+                    <li class="mb-2"><strong>Fotos / Archivos (Opcional):</strong> Solo cuando eliges una foto para tu tarjeta de resumen o importas/exportas copias JSON/GPX.</li>
+                    <li class="mb-2"><strong>Acceso a Internet:</strong> Exclusivamente para cargar teselas de mapas y anuncios de Google AdMob.</li>
+                </ul>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">7. Aviso de Salud y Fitness</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Los pasos, distancias, ritmos y calorías estimadas calculados por Cursus Way tienen fines únicamente informativos y
+                    de actividad física general. La Aplicación no es un dispositivo médico ni sustituye el consejo, diagnóstico o
+                    tratamiento médico.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">8. Privacidad de los Menores</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Cursus Way no está dirigida a menores de 13 años y no recopilamos deliberadamente datos personales de menores de 13 años.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">9. Cambios y Contacto</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Podemos actualizar esta política ocasionalmente; los cambios entran en vigor al publicarse en esta página.
+                    Si tienes preguntas, contáctanos:<br />
+                    Correo electrónico: <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                </p>
+            </section>
+
+            <!-- ============================== FRANÇAIS (FR) ============================== -->
+            <section class="lang-section" data-lang="fr" lang="fr">
+                <h1 class="text-[2rem] mb-1 font-bold text-slate-900 dark:text-white">Cursus Way — Politique de Confidentialité</h1>
+                <p class="text-slate-500 dark:text-slate-400 mb-[30px]">Dernière mise à jour : 20 décembre 2026</p>
+
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    La présente Politique de Confidentialité explique comment <strong>Cursus Way</strong> (<code>com.moonksoftware.cursusway</code>,
+                    l'« Application »), développée par <strong>MoonK Software</strong>, traite les données des utilisateurs. En utilisant
+                    l'Application, vous acceptez les pratiques décrites ci-dessous.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">1. Responsable du Traitement et vos Droits (RGPD)</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    <strong>Responsable du traitement :</strong> MoonK Software<br />
+                    <strong>E-mail de contact :</strong> <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    MoonK Software ne collecte, ne stocke, ne traite ni ne transfère vos données personnelles, vos données de santé/sport
+                    ou votre position GPS sur aucun serveur distant. Seul le SDK publicitaire mentionné ci-dessous (Google AdMob) peut
+                    traiter des données techniques limitées conformément à la politique de Google. Pour toute question relative à vos
+                    droits, contactez-nous à <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">2. Zéro Serveur et Stockage Local</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    Cursus Way est une application <strong>hors ligne (offline-first) et sans serveur</strong>. Vous n'avez pas besoin de
+                    créer un compte, de vous connecter ni de fournir votre nom, e-mail ou numéro de téléphone.
+                </p>
+                <p class="mb-3 font-semibold text-slate-800 dark:text-slate-200">Les données suivantes sont stockées uniquement en local sur votre appareil :</p>
+                <ul class="ml-5 list-disc mb-3 text-slate-600 dark:text-slate-300">
+                    <li class="mb-2">Vos enregistrements de course et de marche (tracés GPS, distance, durée, allure, vitesse, dénivelé, temps intermédiaires et notes)</li>
+                    <li class="mb-2">Votre nombre de pas quotidiens et votre historique</li>
+                    <li class="mb-2">Votre taille, poids et objectifs facultatifs utilisés localement pour estimer les calories et la foulée</li>
+                    <li class="mb-2">Vos préférences et les packs de cartes hors ligne téléchargés</li>
+                </ul>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Vous gardez un contrôle total sur vos données grâce aux outils gratuits <strong>Sauvegarde / Restauration JSON</strong>
+                    et <strong>Export GPX</strong>. Supprimer vos données dans l'Application ou la désinstaller efface définitivement
+                    toutes les données locales.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">3. Localisation et Localisation en Arrière-Plan</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Cursus Way utilise la localisation GPS au premier plan et en arrière-plan <strong>uniquement lorsque vous enregistrez
+                    activement une course ou une marche</strong>, afin de suivre votre itinéraire, distance et allure même écran
+                    verrouillé. Vos données GPS restent strictement dans la base locale de votre appareil et ne sont <strong>jamais
+                    envoyées sur un serveur ni partagées avec des tiers</strong>.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">4. Services Cartographiques (OpenFreeMap)</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Pour afficher les cartes et télécharger des zones hors ligne, votre appareil récupère des tuiles anonymes depuis
+                    <a href="https://openfreemap.org" target="_blank" rel="noopener" class="text-brand-600 dark:text-brand-400 hover:underline">OpenFreeMap</a>.
+                    Aucune donnée de compte, de pas ou de santé n'est transmise.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">5. Publicité Tierce (Google AdMob)</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    Cursus Way est gratuite et financée par <strong>Google AdMob</strong> (Google Mobile Ads SDK) via des annonces
+                    interstitielles en fin de séance et des vidéos récompensées facultatives. Les annonces sont demandées via le flux de
+                    consentement Google UMP en mode <strong>publicités non personnalisées</strong>.
+                </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    <strong>Important :</strong> Vos tracés GPS, pas, taille/poids et données de santé ne sont <strong>jamais partagés</strong>
+                    avec AdMob. AdMob peut uniquement traiter des données techniques limitées (informations de l'appareil, identifiant
+                    publicitaire, région approximative via IP, interactions publicitaires) pour diffuser les annonces et prévenir la fraude.
+                    En savoir plus : <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" class="text-brand-600 dark:text-brand-400 hover:underline">Règles de confidentialité de Google</a>.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">6. Autorisations Utilisées</h2>
+                <ul class="ml-5 list-disc mb-4 text-slate-600 dark:text-slate-300">
+                    <li class="mb-2"><strong>Localisation (Premier et Arrière-Plan) :</strong> Suivi GPS de l'itinéraire, de la distance et de l'allure pendant vos séances actives.</li>
+                    <li class="mb-2"><strong>Activité physique (ACTIVITY_RECOGNITION) :</strong> Accès au podomètre matériel de l'appareil.</li>
+                    <li class="mb-2"><strong>Notifications et Service de Premier Plan :</strong> Contrôles sur l'écran verrouillé pendant une séance et notification quotidienne des pas (facultative).</li>
+                    <li class="mb-2"><strong>Photos / Fichiers (Facultatif) :</strong> Uniquement lorsque vous choisissez une photo pour votre carte de partage ou importez/exportez des fichiers JSON/GPX.</li>
+                    <li class="mb-2"><strong>Accès Internet :</strong> Uniquement pour charger les cartes et les annonces Google AdMob.</li>
+                </ul>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">7. Avertissement Santé et Fitness</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Les pas, distances, allures et calories estimées fournis par Cursus Way sont destinés uniquement au suivi sportif
+                    général. L'Application n'est pas un dispositif médical et ne remplace pas un avis, un diagnostic ou un traitement médical.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">8. Confidentialité des Enfants</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Cursus Way ne s'adresse pas aux enfants de moins de 13 ans. Nous ne collectons sciemment aucune donnée personnelle d'enfants de moins de 13 ans.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">9. Modifications et Contact</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Cette politique peut être mise à jour périodiquement ; les modifications prennent effet dès leur publication sur cette page.
+                    Pour toute question, contactez-nous :<br />
+                    E-mail : <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                </p>
+            </section>
+
+            <!-- ============================== ITALIANO (IT) ============================== -->
+            <section class="lang-section" data-lang="it" lang="it">
+                <h1 class="text-[2rem] mb-1 font-bold text-slate-900 dark:text-white">Cursus Way — Informativa sulla Privacy</h1>
+                <p class="text-slate-500 dark:text-slate-400 mb-[30px]">Ultimo aggiornamento: 20 dicembre 2026</p>
+
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    La presente Informativa sulla Privacy descrive come <strong>Cursus Way</strong> (<code>com.moonksoftware.cursusway</code>,
+                    l'"App"), sviluppata da <strong>MoonK Software</strong>, gestisce i dati degli utenti. Utilizzando l'App accetti le
+                    pratiche descritte in questa pagina.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">1. Titolare del Trattamento e Diritti (GDPR)</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    <strong>Titolare del trattamento:</strong> MoonK Software<br />
+                    <strong>Email di contatto:</strong> <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    MoonK Software non raccoglie, archivia, elabora né trasmette i tuoi dati personali, dati di salute/fitness o la tua
+                    posizione GPS su alcun server remoto. Solo l'SDK pubblicitario indicato di seguito (Google AdMob) può trattare dati
+                    tecnici limitati secondo la normativa di Google. Per qualsiasi richiesta sui tuoi diritti contattaci a
+                    <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">2. Zero Server e Archiviazione Locale</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    Cursus Way è un'app <strong>offline-first e senza server</strong>. Non è richiesto alcun account, accesso, nome,
+                    email o numero di telefono.
+                </p>
+                <p class="mb-3 font-semibold text-slate-800 dark:text-slate-200">I seguenti dati vengono salvati esclusivamente sul tuo dispositivo:</p>
+                <ul class="ml-5 list-disc mb-3 text-slate-600 dark:text-slate-300">
+                    <li class="mb-2">Registrazioni di corsa e camminata (percorsi GPS, distanza, durata, passo, velocità, dislivello, parziali per km e note)</li>
+                    <li class="mb-2">Passi giornalieri e cronologia dei passi</li>
+                    <li class="mb-2">Altezza, peso e obiettivi opzionali usati localmente per stimare calorie e falcata</li>
+                    <li class="mb-2">Preferenze dell'app e pacchetti di mappe offline scaricati su tua richiesta</li>
+                </ul>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Mantieni il pieno controllo dei tuoi dati tramite gli strumenti gratuiti <strong>Backup / Ripristino JSON</strong> ed
+                    <strong>Esportazione GPX</strong>. Puoi eliminare i dati dall'App o disinstallarla per rimuovere definitivamente
+                    tutti i dati locali.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">3. Posizione e Posizione in Background</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Cursus Way utilizza la posizione in primo piano e in background (GPS) <strong>solo mentre registri attivamente una
+                    corsa o una camminata</strong>, per tracciare percorso, distanza e passo anche a schermo bloccato. I dati GPS
+                    rimangono salvati esclusivamente nel database locale del dispositivo e <strong>non vengono mai caricati su server né
+                    condivisi con terze parti</strong>.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">4. Servizi di Mappe (OpenFreeMap)</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Per mostrare le mappe e scaricare aree offline, il dispositivo richiede riquadri mappa anonimi da
+                    <a href="https://openfreemap.org" target="_blank" rel="noopener" class="text-brand-600 dark:text-brand-400 hover:underline">OpenFreeMap</a>.
+                    Nessun dato di account, passi o salute viene inviato.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">5. Pubblicità di Terze Parti (Google AdMob)</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    Cursus Way è gratuita e utilizza <strong>Google AdMob</strong> (Google Mobile Ads SDK) per mostrare annunci
+                    interstitial al termine dell'allenamento e video con premio facoltativi. Gli annunci vengono richiesti tramite il
+                    flusso di consenso Google UMP in modalità <strong>annunci non personalizzati</strong>.
+                </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    <strong>Importante:</strong> I tuoi percorsi GPS, passi, peso/altezza e metriche di salute <strong>non vengono mai
+                    condivisi</strong> con AdMob. AdMob può trattare solo dati tecnici limitati (informazioni del dispositivo, ID
+                    pubblicitario, regione approssimativa basata su IP, interazioni pubblicitarie) per erogare gli annunci e prevenire
+                    frodi. Maggiori dettagli: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" class="text-brand-600 dark:text-brand-400 hover:underline">Privacy e Termini di Google</a>.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">6. Autorizzazioni del Dispositivo</h2>
+                <ul class="ml-5 list-disc mb-4 text-slate-600 dark:text-slate-300">
+                    <li class="mb-2"><strong>Posizione (Primo Piano e Background):</strong> Tracciamento GPS di percorso, distanza e passo durante allenamenti attivi.</li>
+                    <li class="mb-2"><strong>Attività Fisica (ACTIVITY_RECOGNITION):</strong> Accesso al contapassi hardware del dispositivo.</li>
+                    <li class="mb-2"><strong>Notifiche e Servizio in Primo Piano:</strong> Controlli su schermata di blocco durante la corsa e notifica opzionale dei passi giornalieri.</li>
+                    <li class="mb-2"><strong>Foto / File (Opzionale):</strong> Solo su tua azione per scegliere una foto per la scheda di condivisione o importare/esportare backup JSON/GPX.</li>
+                    <li class="mb-2"><strong>Accesso a Internet:</strong> Esclusivamente per caricare mappe e annunci Google AdMob.</li>
+                </ul>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">7. Esclusione di Responsabilità Medica</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Passi, distanza, passo e calorie stimate calcolati da Cursus Way hanno esclusivamente scopo informativo e di fitness
+                    generale. L'App non è un dispositivo medico e non sostituisce pareri, diagnosi o trattamenti medici.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">8. Privacy dei Minori</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Cursus Way non è destinata a minori di 13 anni e non raccogliamo consapevolmente dati personali di minori di 13 anni.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">9. Modifiche e Contatti</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Questa informativa può essere aggiornata periodicamente; le modifiche entrano in vigore al momento della pubblicazione.
+                    Per domande contattaci:<br />
+                    Email: <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                </p>
+            </section>
+
+            <!-- ============================== PORTUGUÊS (PT) ============================== -->
+            <section class="lang-section" data-lang="pt" lang="pt">
+                <h1 class="text-[2rem] mb-1 font-bold text-slate-900 dark:text-white">Cursus Way — Política de Privacidade</h1>
+                <p class="text-slate-500 dark:text-slate-400 mb-[30px]">Última atualização: 20 de dezembro de 2026</p>
+
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Esta Política de Privacidade explica como o <strong>Cursus Way</strong> (<code>com.moonksoftware.cursusway</code>,
+                    o "Aplicativo"), desenvolvido pela <strong>MoonK Software</strong>, trata os dados dos usuários. Ao utilizar o
+                    Aplicativo, você concorda com as práticas descritas nesta política.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">1. Controlador de Dados e Seus Direitos (LGPD / RGPD)</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    <strong>Controlador:</strong> MoonK Software<br />
+                    <strong>E-mail de contato:</strong> <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    A MoonK Software não coleta, armazena, processa nem transmite seus dados pessoais, dados de saúde/atividade ou sua
+                    localização GPS em nenhum servidor próprio. Apenas o SDK de anúncios listado abaixo (Google AdMob) pode processar
+                    dados técnicos limitados sob a política do Google. Para dúvidas sobre seus direitos, escreva para
+                    <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">2. Sem Servidores e Armazenamento Local</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    O Cursus Way é um aplicativo <strong>offline-first e sem servidores</strong>. Você não precisa criar conta, fazer
+                    login nem fornecer nome, e-mail ou telefone.
+                </p>
+                <p class="mb-3 font-semibold text-slate-800 dark:text-slate-200">Os seguintes dados ficam armazenados apenas localmente no seu dispositivo:</p>
+                <ul class="ml-5 list-disc mb-3 text-slate-600 dark:text-slate-300">
+                    <li class="mb-2">Seus registros de corrida e caminhada (rotas GPS, distância, duração, ritmo, velocidade, elevação, parciais por km e notas)</li>
+                    <li class="mb-2">Sua contagem diária de passos e histórico</li>
+                    <li class="mb-2">Altura, peso e metas opcionais usados localmente para estimar calorias e passada</li>
+                    <li class="mb-2">Preferências do app e pacotes opcionais de mapas offline</li>
+                </ul>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Você tem controle total sobre seus dados: use as ferramentas gratuitas de <strong>Backup / Restauração JSON</strong>
+                    e <strong>Exportação GPX</strong>, apague registros no app ou desinstale o Aplicativo para remover permanentemente
+                    todos os dados locais.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">3. Localização e Localização em Segundo Plano</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    O Cursus Way usa localização em primeiro e segundo plano (GPS) <strong>somente enquanto você grava ativamente uma
+                    corrida ou caminhada</strong>, para registrar rota, distância e ritmo mesmo com a tela bloqueada. Os dados de GPS
+                    ficam exclusivamente no banco local do seu dispositivo e <strong>nunca são enviados a servidores nem compartilhados
+                    com terceiros</strong>.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">4. Serviços de Mapas (OpenFreeMap)</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Para exibir mapas e baixar regiões offline, o dispositivo carrega blocos de mapa anônimos do
+                    <a href="https://openfreemap.org" target="_blank" rel="noopener" class="text-brand-600 dark:text-brand-400 hover:underline">OpenFreeMap</a>.
+                    Nenhum dado de conta, passos ou saúde é enviado.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">5. Publicidade de Terceiros (Google AdMob)</h2>
+                <p class="mb-3 text-slate-700 dark:text-slate-300">
+                    O Cursus Way é gratuito e utiliza <strong>Google AdMob</strong> (Google Mobile Ads SDK) para exibir anúncios
+                    intersticiais ao concluir um treino e vídeos premiados opcionais. Os anúncios são solicitados com o fluxo de
+                    consentimento Google UMP em modo de <strong>anúncios não personalizados</strong>.
+                </p>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    <strong>Importante:</strong> Suas rotas GPS, passos, peso/altura e dados de saúde <strong>nunca são compartilhados</strong>
+                    com o AdMob. O AdMob pode processar apenas dados técnicos limitados (informações do dispositivo, ID de publicidade,
+                    região aproximada via IP e interações com anúncios) para exibir anúncios e prevenir fraudes. Saiba mais em
+                    <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" class="text-brand-600 dark:text-brand-400 hover:underline">Privacidade e Termos do Google</a>.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">6. Permissões do Dispositivo</h2>
+                <ul class="ml-5 list-disc mb-4 text-slate-600 dark:text-slate-300">
+                    <li class="mb-2"><strong>Localização (Primeiro e Segundo Plano):</strong> Rastreamento GPS de rota, distância e ritmo durante treinos ativos.</li>
+                    <li class="mb-2"><strong>Atividade Física (ACTIVITY_RECOGNITION):</strong> Acesso ao contador de passos do hardware.</li>
+                    <li class="mb-2"><strong>Notificações e Serviço em Primeiro Plano:</strong> Controles na tela de bloqueio durante corridas e notificação opcional de passos diários.</li>
+                    <li class="mb-2"><strong>Fotos / Arquivos (Opcional):</strong> Apenas quando você escolhe uma foto para o cartão de compartilhamento ou importa/exporta backups JSON/GPX.</li>
+                    <li class="mb-2"><strong>Acesso à Internet:</strong> Exclusivamente para carregar mapas e anúncios do Google AdMob.</li>
+                </ul>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">7. Aviso de Saúde e Fitness</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Os passos, distâncias, ritmos e calorias estimadas calculados pelo Cursus Way têm finalidade exclusivamente esportiva
+                    e informativa. O Aplicativo não é um dispositivo médico e não substitui orientação, diagnóstico ou tratamento médico.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">8. Privacidade de Crianças</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    O Cursus Way não é destinado a menores de 13 anos e não coletamos intencionalmente dados pessoais de crianças menores de 13 anos.
+                </p>
+
+                <h2 class="text-[1.3rem] mt-[30px] mb-[15px] font-bold text-slate-900 dark:text-white">9. Alterações e Contato</h2>
+                <p class="mb-4 text-slate-700 dark:text-slate-300">
+                    Esta política pode ser atualizada periodicamente; as alterações entram em vigor assim que publicadas nesta página.
+                    Se tiver dúvidas, entre em contato:<br />
+                    E-mail: <a href="mailto:moonksoftware@gmail.com" class="text-brand-600 dark:text-brand-400 hover:underline">moonksoftware@gmail.com</a>
+                </p>
+            </section>
         </div>
     </div>
+
+    <script>
+        (function () {
+            var SUPPORTED = ['tr', 'en', 'de', 'es', 'fr', 'it', 'pt'];
+            var sections = document.querySelectorAll('[data-lang]');
+            var buttons = document.querySelectorAll('[data-lang-btn]');
+
+            function detectInitialLang() {
+                try {
+                    var params = new URLSearchParams(window.location.search);
+                    var q = (params.get('lang') || '').toLowerCase().slice(0, 2);
+                    if (SUPPORTED.indexOf(q) !== -1) return q;
+                } catch (e) {}
+                var nav = ((navigator.language || navigator.userLanguage || 'en') + '').toLowerCase().slice(0, 2);
+                return SUPPORTED.indexOf(nav) !== -1 ? nav : 'en';
+            }
+
+            function setLang(code, updateUrl) {
+                if (SUPPORTED.indexOf(code) === -1) code = 'en';
+                document.documentElement.lang = code;
+                for (var i = 0; i < sections.length; i++) {
+                    var s = sections[i];
+                    if (s.getAttribute('data-lang') === code) {
+                        s.classList.remove('hidden-lang');
+                    } else {
+                        s.classList.add('hidden-lang');
+                    }
+                }
+                for (var j = 0; j < buttons.length; j++) {
+                    var b = buttons[j];
+                    var active = b.getAttribute('data-lang-btn') === code;
+                    b.className = active
+                        ? 'px-3 py-1.5 rounded-lg text-xs font-semibold border transition cursor-pointer bg-brand-500 text-white border-brand-500'
+                        : 'px-3 py-1.5 rounded-lg text-xs font-semibold border transition cursor-pointer bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-300 dark:border-slate-700 hover:border-brand-500';
+                }
+                if (updateUrl && window.history && window.history.replaceState) {
+                    var url = new URL(window.location.href);
+                    url.searchParams.set('lang', code);
+                    window.history.replaceState({}, '', url.toString());
+                }
+            }
+
+            for (var k = 0; k < buttons.length; k++) {
+                buttons[k].addEventListener('click', function () {
+                    setLang(this.getAttribute('data-lang-btn'), true);
+                });
+            }
+
+            setLang(detectInitialLang(), false);
+        })();
+    </script>
 </body>
 
 </html>
